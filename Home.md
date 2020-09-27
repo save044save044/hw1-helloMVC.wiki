@@ -1,7 +1,6 @@
 웹프레임워크 1차과제 
 1692009 김동규
-
-[DoRegister.java]
+[DoRegister]
 package controller;
 
 import java.io.IOException;
@@ -54,8 +53,7 @@ public class DoRegister extends HttpServlet {
 	}
 
 }
-
-[registerForm.jsp]
+[registerForm]
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
 <!DOCTYPE html>
@@ -93,7 +91,7 @@ public class DoRegister extends HttpServlet {
 </body>
 </html>
 
-[registerSuccess.jsp]
+[registerSuccess]
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
  
@@ -129,3 +127,4 @@ public class DoRegister extends HttpServlet {
 </html>
 
 이상입니다. 프로젝트도 올려놓았습니다.
+
